@@ -17,11 +17,13 @@ biological replicates per condition. Raw/source RNA-seq data used in the paper a
 available from **DDBJ accession [DRA015952](https://ddbj.nig.ac.jp/resource/sra-submission/DRA015952)**.
 Raw reads are not duplicated here.
 
-**Release:** v1.0.0 (2026-11-01). **Zenodo core DOI:**
+**Release:** v1.0.0 (2026-11-01). **Zenodo core archive (published):**
 [10.5281/zenodo.23361275](https://doi.org/10.5281/zenodo.23361275).
-This DOI is reserved for the core archive; it may not resolve until the deposit
-owner publishes it. Zenodo publication is managed by the authors separately from
-the GitHub release.
+
+**Associated bioRxiv preprint:**
+[Top2All: Benchmarking sparse-to-transcriptome reconstruction from high-expression profiles across sex- and sex-steroid-defined conditions](https://doi.org/10.64898/2026.10.31.763361)
+(DOI: [10.64898/2026.10.31.763361](https://doi.org/10.64898/2026.10.31.763361)).
+A revised preprint has been submitted for screening; follow the bioRxiv DOI for the posted version.
 
 ## Benchmark design
 
