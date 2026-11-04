@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this software repository and the associated Top2All manuscript."
+message: "Please cite this software repository and the associated Top2All bioRxiv preprint (DOI: 10.64898/2026.10.31.763361)."
 type: software
 title: "Top2All: Benchmarking sparse-to-transcriptome reconstruction from high-expression profiles across sex- and sex-steroid-defined conditions"
 authors:
