@@ -23,7 +23,6 @@ Raw reads are not duplicated here.
 **Associated bioRxiv preprint:**
 [Top2All: Benchmarking sparse-to-transcriptome reconstruction from high-expression profiles across sex- and sex-steroid-defined conditions](https://doi.org/10.64898/2026.10.31.763361)
 (DOI: [10.64898/2026.10.31.763361](https://doi.org/10.64898/2026.10.31.763361)).
-A revised preprint has been submitted for screening; follow the bioRxiv DOI for the posted version.
 
 ## Benchmark design
 
