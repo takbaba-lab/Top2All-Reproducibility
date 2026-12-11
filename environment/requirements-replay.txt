@@ -1,0 +1,7 @@
+# Verified with Python 3.12. Prefer a platform with compatible wheels.
+numpy==2.5.5
+pandas==2.2.3
+scipy==1.18.1
+matplotlib==3.11.2
+pypdf==6.21.4
+Pillow==13.0.0
