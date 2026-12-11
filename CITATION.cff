@@ -1,17 +1,24 @@
 cff-version: 1.2.0
-message: "Please cite this software repository and the associated Top2All bioRxiv preprint (DOI: 10.64898/2026.10.31.763361)."
+message: "Cite the exact software version and its companion dataset."
 type: software
-title: "Top2All: Benchmarking sparse-to-transcriptome reconstruction from high-expression profiles across sex- and sex-steroid-defined conditions"
+title: "Top2All: Transcriptome reconstruction from top-ranked bulk RNA-seq genes across sex and sex-steroid conditions in mouse adrenal zona fasciculata"
 authors:
   - family-names: Nishio
     given-names: Yuki
   - family-names: Yamashita
     given-names: Takayoshi
+    orcid: "https://orcid.org/0000-0003-2631-9856"
   - family-names: Baba
     given-names: Takashi
-    email: baba.takashi.547@m.kyushu-u.ac.jp
+    orcid: "https://orcid.org/0000-0001-8767-9877"
 repository-code: "https://github.com/takbaba-lab/Top2All-Reproducibility"
-doi: "10.5281/zenodo.23361275"
-version: "1.0.0"
+version: "1.1.0"
 license: MIT
-date-released: "2026-11-01"
+references:
+  - type: article
+    title: "Top2All bioRxiv preprint"
+    doi: "10.64898/2026.10.31.763361"
+  - type: data
+    title: "Top2All reproducibility archive (version 1.0.0)"
+    doi: "10.5281/zenodo.23361275"
+    version: "1.0.0"

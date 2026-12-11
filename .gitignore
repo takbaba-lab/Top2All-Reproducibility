@@ -10,3 +10,12 @@ outputs/
 *.bin
 *.safetensors
 *.pkl
+
+# Local replay and external release assets
+external/
+replay/
+replayed-figures/
+*.zip
+*.pt
+*.safetensors
+*.npz
