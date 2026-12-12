@@ -8,7 +8,7 @@ Version 1.1.0 adds regularized linear and compact MLP baselines, strict fold-loc
 
 ## Reproducibility resources
 
-The authors will publish the versioned Zenodo data record manually. The v1.1.0 DOI is pending. The record will provide the core archive and two complementary weight archives. Do not use the historical v1.0.0 DOI when citing the new dataset version.
+[Zenodo v1.1.0](https://doi.org/10.5281/zenodo.25081751) provides the reproducibility core and two complementary model-weight archives. Cite this version-specific DOI for the revised dataset. The final article labels follow the order of first citation. See [the publication crosswalk](PUBLICATION_ASSET_MAPPING.md) for the final figures, supplementary tables and a replay script that uses the frozen v1.1.0 inputs.
 
 - **Saved predictions.** The core contains the curated profiles, ranks, folds, saved formal predictions, evaluation tables and complete Methods. Numerical replay re-scores 576 original prediction files and verifies 540 saved metric medians.
 - **Figures.** The archived source tables, signed historical background vectors and plotting scripts regenerate all 13 publication figures.

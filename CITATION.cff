@@ -15,6 +15,10 @@ repository-code: "https://github.com/takbaba-lab/Top2All-Reproducibility"
 version: "1.1.0"
 license: MIT
 references:
+  - type: data
+    title: "Top2All revised reproducibility dataset (version 1.1.0)"
+    doi: "10.5281/zenodo.25081751"
+    version: "1.1.0"
   - type: article
     title: "Top2All bioRxiv preprint"
     doi: "10.64898/2026.10.31.763361"
